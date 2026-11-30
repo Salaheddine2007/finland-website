@@ -1861,10 +1861,11 @@
       "keyword": "iptv links m3u",
       "volume": 20,
       "kd": 0,
-      "status": "pending",
-      "posted_date": null,
+      "status": "done",
+      "posted_date": "2026-11-30",
       "post_id": null,
-      "trunk": "apps_players"
+      "trunk": "apps_players",
+      "url": "/blog/iptv-links-m3u/"
     },
     {
       "keyword": "iptv list m3u8",
