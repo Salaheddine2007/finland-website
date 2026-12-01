@@ -1881,10 +1881,11 @@
       "keyword": "iptv login",
       "volume": 20,
       "kd": 0,
-      "status": "pending",
-      "posted_date": null,
+      "status": "done",
+      "posted_date": "2026-12-01",
       "post_id": null,
-      "trunk": "general"
+      "trunk": "general",
+      "url": "/blog/iptv-login/"
     },
     {
       "keyword": "iptv logotipo",
