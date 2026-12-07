@@ -1991,10 +1991,11 @@
       "keyword": "iptv on ps4",
       "volume": 20,
       "kd": 0,
-      "status": "pending",
-      "posted_date": null,
+      "status": "done",
+      "posted_date": "2026-12-07",
       "post_id": null,
-      "trunk": "general"
+      "trunk": "general",
+      "url": "/blog/iptv-on-ps4/"
     },
     {
       "keyword": "iptv online",
